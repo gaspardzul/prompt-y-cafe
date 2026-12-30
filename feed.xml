@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Prompt y Café en 5 minutos</title>
+    <link>https://github.com/gaspardzul/prompt-y-cafe</link>
+    <atom:link href="https://raw.githubusercontent.com/gaspardzul/prompt-y-cafe/main/feed.xml" rel="self" type="application/rss+xml"/>
+    <description>Tu café de la mañana con lo importante de la inteligencia artificial: novedades, agentes, modelos y regulación, explicado con calma y sin humo, en cinco minutos. Cada mañana, Gaspi y Valeria repasan lo importante del día a partir de la Revista de IA que preparamos cada mañana y lo aterrizan a tu trabajo y tu vida. Voces generadas con inteligencia artificial.</description>
+    <language>es-mx</language>
+    <copyright>Jose Gaspar Dzul Cetina</copyright>
+    <itunes:author>Jose Gaspar Dzul Cetina</itunes:author>
+    <itunes:summary>Tu café de la mañana con lo importante de la inteligencia artificial: novedades, agentes, modelos y regulación, explicado con calma y sin humo, en cinco minutos. Cada mañana, Gaspi y Valeria repasan lo importante del día a partir de la Revista de IA que preparamos cada mañana y lo aterrizan a tu trabajo y tu vida. Voces generadas con inteligencia artificial.</itunes:summary>
+    <itunes:owner>
+      <itunes:name>Jose Gaspar Dzul Cetina</itunes:name>
+      <itunes:email>casper088@gmail.com</itunes:email>
+    </itunes:owner>
+    <itunes:image href="https://raw.githubusercontent.com/gaspardzul/prompt-y-cafe/main/cover.jpg"/>
+    <image>
+      <url>https://raw.githubusercontent.com/gaspardzul/prompt-y-cafe/main/cover.jpg</url>
+      <title>Prompt y Café en 5 minutos</title>
+      <link>https://github.com/gaspardzul/prompt-y-cafe</link>
+    </image>
+    <itunes:category text="Technology"/>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:type>episodic</itunes:type>
+    <managingEditor>casper088@gmail.com (Jose Gaspar Dzul Cetina)</managingEditor>
+    <item>
+      <title>Capacidad y control, el cierre de 2026</title>
+      <description>Gaspi y Valeria repasan la edición del 30 de diciembre de 2026 de la Revista de IA que preparamos cada mañana: la copia de código de Gemini 4, el acceso restringido a los modelos más avanzados, agentes que operan tu computadora y la primera ley integral de IA de China.</description>
+      <itunes:summary>Gaspi y Valeria repasan la edición del 30 de diciembre de 2026 de la Revista de IA que preparamos cada mañana: la copia de código de Gemini 4, el acceso restringido a los modelos más avanzados, agentes que operan tu computadora y la primera ley integral de IA de China.</itunes:summary>
+      <itunes:author>Jose Gaspar Dzul Cetina</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:duration>329</itunes:duration>
+      <guid isPermaLink="false">capacidad-y-control-el-cierre-de-2026-2026-12-30</guid>
+      <pubDate>Wed, 30 Dec 2026 15:15:00 GMT</pubDate>
+      <enclosure url="https://muse.ai/podcasts/media/1421679814366542/d820a419-12c8-46ca-9759-67dad0f7f45a/ep-cf28dd47-339f-4966-aa1f-b38f46dc1e38.mp3" length="5299172" type="audio/mpeg"/>
+    </item>
+  </channel>
+</rss>
