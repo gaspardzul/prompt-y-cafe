@@ -24,6 +24,18 @@
     <itunes:type>episodic</itunes:type>
     <managingEditor>casper088@gmail.com (Jose Gaspar Dzul Cetina)</managingEditor>
     <item>
+      <title>Diciembre sin pausa: modelos por todos lados</title>
+      <description>Gaspi y Valeria cierran 2026 con la edición del 31 de diciembre de la Revista de IA que preparamos cada mañana: el robo de código de Gemini 4, 228 modelos lanzados en un trimestre, agentes que ya trabajan con gráficos, imágenes generadas en el teléfono y el compromiso entre capacidad y velocidad.</description>
+      <itunes:summary>Gaspi y Valeria cierran 2026 con la edición del 31 de diciembre de la Revista de IA que preparamos cada mañana: el robo de código de Gemini 4, 228 modelos lanzados en un trimestre, agentes que ya trabajan con gráficos, imágenes generadas en el teléfono y el compromiso entre capacidad y velocidad.</itunes:summary>
+      <itunes:author>Jose Gaspar Dzul Cetina</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:duration>451</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/gaspardzul/prompt-y-cafe/main/episodes/diciembre-sin-pausa-modelos-por-todos-lados.jpg"/>
+      <guid isPermaLink="false">diciembre-sin-pausa-modelos-por-todos-lados-2026-12-31</guid>
+      <pubDate>Thu, 31 Dec 2026 15:20:00 GMT</pubDate>
+      <enclosure url="https://muse.ai/podcasts/media/1421679814366542/d820a419-12c8-46ca-9759-67dad0f7f45a/ep-c26786d7-eebd-41a8-9e21-4ff54f789de1.mp3" length="7241060" type="audio/mpeg"/>
+    </item>
+    <item>
       <title>Agentes de IA, explicados sin humo</title>
       <description>El tema a fondo de la noche: Gaspi y Valeria explican qué es un agente de inteligencia artificial, cómo funciona por dentro, qué ya puede hacer en el trabajo real y qué vigilar antes de fiarse, a partir de la Revista de IA que preparamos cada mañana.</description>
       <itunes:summary>El tema a fondo de la noche: Gaspi y Valeria explican qué es un agente de inteligencia artificial, cómo funciona por dentro, qué ya puede hacer en el trabajo real y qué vigilar antes de fiarse, a partir de la Revista de IA que preparamos cada mañana.</itunes:summary>
