@@ -24,6 +24,18 @@
     <itunes:type>episodic</itunes:type>
     <managingEditor>casper088@gmail.com (Jose Gaspar Dzul Cetina)</managingEditor>
     <item>
+      <title>2027 arranca fuerte: Grok 5, un modelo abierto gigante y 44 leyes nuevas</title>
+      <description>Gaspi y Valeria arrancan 2027 con la edición del 1 de enero de la Revista de IA que preparamos cada mañana: Grok 5 en beta, River-1-Base abierto, Claude renovado sin subida de precio, Gemini Flash al doble, 44 leyes de IA en vigor en Estados Unidos, la ley integral de China y dos avisos de privacidad de Anthropic y OpenAI.</description>
+      <itunes:summary>Gaspi y Valeria arrancan 2027 con la edición del 1 de enero de la Revista de IA que preparamos cada mañana: Grok 5 en beta, River-1-Base abierto, Claude renovado sin subida de precio, Gemini Flash al doble, 44 leyes de IA en vigor en Estados Unidos, la ley integral de China y dos avisos de privacidad de Anthropic y OpenAI.</itunes:summary>
+      <itunes:author>Jose Gaspar Dzul Cetina</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:duration>462</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/gaspardzul/prompt-y-cafe/main/episodes/2027-arranca-fuerte-grok-5-un-modelo-abierto-gigante-y-44-leyes-nuevas.jpg"/>
+      <guid isPermaLink="false">2027-arranca-fuerte-grok-5-un-modelo-abierto-gigante-y-44-leyes-nuevas-2027-01-01</guid>
+      <pubDate>Fri, 01 Jan 2027 15:19:49 GMT</pubDate>
+      <enclosure url="https://muse.ai/podcasts/media/1421679814366542/d820a419-12c8-46ca-9759-67dad0f7f45a/ep-5d8642ed-25c5-42fa-ae92-6a8c3b0d5dc9.mp3" length="7413092" type="audio/mpeg"/>
+    </item>
+    <item>
       <title>Modelos de razonamiento, explicados sin humo</title>
       <description>El tema a fondo de la noche: Gaspi y Valeria explican qué es un modelo de razonamiento, cómo usa su borrador como memoria de trabajo antes de responder, dónde ayuda de verdad y qué vigilar antes de fiarse, a partir de la Revista de IA que preparamos cada mañana.</description>
       <itunes:summary>El tema a fondo de la noche: Gaspi y Valeria explican qué es un modelo de razonamiento, cómo usa su borrador como memoria de trabajo antes de responder, dónde ayuda de verdad y qué vigilar antes de fiarse, a partir de la Revista de IA que preparamos cada mañana.</itunes:summary>
