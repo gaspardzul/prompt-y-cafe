@@ -24,6 +24,18 @@
     <itunes:type>episodic</itunes:type>
     <managingEditor>casper088@gmail.com (Jose Gaspar Dzul Cetina)</managingEditor>
     <item>
+      <title>MCP, el enchufe universal de la IA, explicado sin humo</title>
+      <description>El tema a fondo de la noche: Gaspi y Valeria explican qué es MCP, el enchufe universal que conecta la inteligencia artificial con tu calendario, tus archivos y tus herramientas de trabajo, cómo funciona por dentro y qué permisos revisar antes de conectar un servidor, a partir de la Revista de IA que preparamos cada mañana.</description>
+      <itunes:summary>El tema a fondo de la noche: Gaspi y Valeria explican qué es MCP, el enchufe universal que conecta la inteligencia artificial con tu calendario, tus archivos y tus herramientas de trabajo, cómo funciona por dentro y qué permisos revisar antes de conectar un servidor, a partir de la Revista de IA que preparamos cada mañana.</itunes:summary>
+      <itunes:author>Jose Gaspar Dzul Cetina</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:duration>519</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/gaspardzul/prompt-y-cafe/main/episodes/mcp-el-enchufe-universal-de-la-ia-explicado-sin-humo.jpg"/>
+      <guid isPermaLink="false">mcp-el-enchufe-universal-de-la-ia-explicado-sin-humo-2027-01-01</guid>
+      <pubDate>Sat, 02 Jan 2027 02:37:38 GMT</pubDate>
+      <enclosure url="https://muse.ai/podcasts/media/1421679814366542/d820a419-12c8-46ca-9759-67dad0f7f45a/ep-ca485879-d632-4c69-aa4c-0950ff376648.mp3" length="8336228" type="audio/mpeg"/>
+    </item>
+    <item>
       <title>2027 arranca fuerte: Grok 5, un modelo abierto gigante y 44 leyes nuevas</title>
       <description>Gaspi y Valeria arrancan 2027 con la edición del 1 de enero de la Revista de IA que preparamos cada mañana: Grok 5 en beta, River-1-Base abierto, Claude renovado sin subida de precio, Gemini Flash al doble, 44 leyes de IA en vigor en Estados Unidos, la ley integral de China y dos avisos de privacidad de Anthropic y OpenAI.</description>
       <itunes:summary>Gaspi y Valeria arrancan 2027 con la edición del 1 de enero de la Revista de IA que preparamos cada mañana: Grok 5 en beta, River-1-Base abierto, Claude renovado sin subida de precio, Gemini Flash al doble, 44 leyes de IA en vigor en Estados Unidos, la ley integral de China y dos avisos de privacidad de Anthropic y OpenAI.</itunes:summary>
